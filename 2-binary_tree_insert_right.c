@@ -20,12 +20,11 @@ binary_tree_t *binary_tree_insert_right(binary_tree_t *parent, int value)
 	{
 		return (NULL);
 	}
-	if (!parent->right)
+	if (parent->right != NULL)
 	{
 		child = parent->right;
 		new_node->right = child;
 		child->parent = new_node;
 	}
-	new_node->right = new_node;
 	return (new_node);
 }
