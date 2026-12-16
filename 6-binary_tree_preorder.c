@@ -1,4 +1,5 @@
 #include "binary_trees.h"
+#include <stddef.h>
 /**
  * binary_tree_preorder - traver the tree in a preoder way
  * @tree: node to root of binary tree
