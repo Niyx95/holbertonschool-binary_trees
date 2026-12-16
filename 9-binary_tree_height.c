@@ -21,7 +21,7 @@ size_t binary_tree_height(const binary_tree_t *tree)
 	}
 	if (height_left > height_right)
 	{
-		return (height_left + 1);
+		return (height_left);
 	}
-	return (height_right + 1);
+	return (height_right);
 }
